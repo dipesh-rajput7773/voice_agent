@@ -1,0 +1,16 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs and IDE configurations
+.vercel
+.vscode/
+.idea/
+.DS_Store
+dist/
+build/
